@@ -1,0 +1,14 @@
+{
+  "name": "readability-preview-test",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "preview.js",
+  "scripts": {
+    "preview": "node preview.js"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.5.0",
+    "jsdom": "^26.0.0"
+  }
+}
+
